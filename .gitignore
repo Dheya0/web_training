@@ -1,0 +1,24 @@
+# Node
+node_modules/
+npm-debug.log
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Visual Studio / VSCode
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Archives
+*.7z
+*.zip
+*.rar
+
+# Ignore nested repository (if present)
+web_training/

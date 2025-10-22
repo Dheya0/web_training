@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: "consoles", sans-serif;
+}
+
+/* Page background (light and unobtrusive) */
+body{
+    background: linear-gradient(135deg,#e5e7e9 0%, #c5f499f9 100%);
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    padding: 40px 20px;
+}
+
+/* Center container and provide a responsive max width */
+.my-box{
+    max-width: 800px;
+    width: 80%;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: rgba(255,255,255,0.95);
+    border-radius: 60px;
+    box-shadow: 10px 12px 40px rgba(18,38,63,0.12);
+    overflow: hidden;
+}
+
+/* Left image panel */
+.my-img{
+    background-image: url(../images/3.jpg);
+    background-size: cover;
+    background-position: center center;
+    min-height: 420px;
+}
+
+/* Form side */
+.my-form{
+    padding: 36px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-heading{
+    margin-bottom: 6px;
+    font-weight: 600;
+    font-size: 22px;
+    color: #122338;
+}
+
+.form-subheading{
+    font-weight: 300;
+    color: #50607a;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+/* Form controls */
+.my-form label{
+    display: block;
+    font-size: 13px;
+    color: #455061;
+    margin-bottom: 6px;
+}
+
+.my-form input,
+.my-form textarea,
+.my-form select{
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 14px;
+    color: #213044;
+    background: #ffffff;
+    border: 1px solid #e6e9ef;
+    border-radius: 10px;
+    transition: box-shadow 180ms ease, border-color 180ms ease, transform 120ms ease;
+}
+
+.my-form input::placeholder,
+.my-form textarea::placeholder{
+    color: #9aa4b2;
+}
+
+.my-form input:focus,
+.my-form textarea:focus,
+.my-form select:focus{
+    outline: none;
+    border-color: #6fa8ff;
+    box-shadow: 0 6px 18px rgba(111,151,255,0.14);
+}
+
+.my-form textarea{
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Helper row for two-column fields */
+.form-row{
+    display: flex;
+    gap: 12px;
+}
+
+.form-row > *{
+    flex: 1 1 0;
+}
+
+.helper-text{
+    font-size: 12px;
+    color: #7a8796;
+}
+
+/* Submit button */
+.submit-btn{
+    margin-top: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 18px;
+    background: linear-gradient(90deg,#3b82f6 0%, #7c3aed 100%);
+    color: #fff;
+    border: none;
+    border-radius: 100px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(113, 86, 159, 0.18);
+    transition: transform 120ms ease, box-shadow 180ms ease, opacity 150ms ease;
+}
+
+.submit-btn:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(6, 236, 186, 0.18);
+}
+
+.submit-btn:active{
+    transform: translateY(0);
+    opacity: 0.96;
+}
+
+/* Small visual tweaks */
+.field-inline{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Responsive: switch to single column on small screens */
+@media (max-width: 760px){
+    .my-box{
+        grid-template-columns: 1fr;
+    }
+    .my-img{
+        min-height: 180px;
+        height: 180px;
+    }
+    .my-form{
+        padding: 24px;
+    }
+    .form-row{
+        flex-direction: column;
+    }
+}
+
+/* Utility: visually hidden label for accessibility if needed */
+.visually-hidden{
+    position: absolute !important;
+    height: 1px; width: 1px;
+    overflow: hidden;
+    clip: rect(1px, 1px, 1px, 1px);
+    white-space: nowrap; /* added line */
+}
